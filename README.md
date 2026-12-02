@@ -4,7 +4,13 @@ Your agent says "done." Agentproof shows the proof.
 
 Agentproof is a plugin for Claude Code. It examines the work of an AI coding agent after each turn. It compares the session transcript with the changes in the repository.
 
-**Status: early development.** Milestones 1 to 4 are built. Agentproof runs ten rule checks and an optional AI check, gives a verdict and writes a full HTML report. It is not ready for production use. Read [the known limits](docs/about.md#known-limits-today) and [the roadmap](docs/roadmap.md).
+**Status: development stopped on 2 December 2026.** A replay of 79 real sessions found almost no real problems, and many false alarms. Read [the replay result](docs/analysis/replay-2026-12.md). The code stays here under the MIT or Apache 2.0 license. Nobody maintains it, and it is not ready for production use.
+
+Agentproof runs ten rule checks and an optional AI check, gives a verdict and writes a full HTML report. Read [the known limits](docs/about.md#known-limits-today) and [the roadmap](docs/roadmap.md).
+
+## License
+
+You can use Agentproof under the [MIT license](LICENSE-MIT) or the [Apache License 2.0](LICENSE-APACHE). You select one.
 
 ## Documentation
 

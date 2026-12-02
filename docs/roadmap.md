@@ -1,6 +1,8 @@
 # Agentproof roadmap
 
-Last update: 5 November 2026. Status of Phase A: Done. A1 to A7 are done, and Phase B is next.
+Last update: 2 December 2026. **Status: closed.** The maintainer stopped the development on 2 December 2026. A replay of 79 real sessions found almost no real problems, and many false alarms. [analysis/replay-2026-12.md](analysis/replay-2026-12.md) gives the result. The items that are not done stay as they are.
+
+Status on 5 November 2026: Phase A was done. A1 to A7 were done, and Phase B was next.
 
 The maintainer and Claude Code built milestones 1 to 4 of Agentproof on 3 November 2026. The product analysis of 4 November 2026 found that Agentproof is not ready for production use. Its main check gives false passes, and nobody can install it without a manual build. Phase A fixes the 8 P0 blockers in weeks 1 to 4, each with a regression test. The maintainer confirmed the start of Phase A on 4 November 2026. A1, the fix for the false pass, is done on the same day (see "A1 result").
 
@@ -739,3 +741,5 @@ These are the 8 risks in [section 11 of the analysis](product-analysis.md#11-ris
 - 5 November 2026: A6 is in commit `c342315`.
 - 5 November 2026: A7 is done, so all items of Phase A are done. The section "A7 result" gives the changes, the test results and the limits that stay.
 - 5 November 2026: A7 is in commit `4bb9cf4`.
+- 7 November 2026: release v0.1.0 is published, and it installs in the Claude desktop app (B1 in progress).
+- 2 December 2026: the roadmap is closed. A replay of 79 real sessions found 2 new true findings and 0 true dangerous commands in 101 Critical findings. The maintainer stopped the development. The repository has the files `LICENSE-MIT` and `LICENSE-APACHE` now.

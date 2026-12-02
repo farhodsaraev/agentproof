@@ -6,7 +6,9 @@ Agentproof is a plugin for Claude Code with a local engine. After each turn of t
 
 > **Status on 4 November 2026: early development.** The maintainer built milestones 1 to 4. Two parts are still open: the macOS build of milestone 1 and a test of milestone 4 with a real API key. Agentproof is not ready for production use. Read [Known limits today](#known-limits-today) and the [roadmap](roadmap.md).
 
-**License.** The files `plugin.json` and `Cargo.toml` give the license MIT OR Apache-2.0. But the repository has no LICENSE file, so the code is not open source yet. The plan is that all rules, the report, the plugin and the engine always cost no money.
+> **Status on 2 December 2026: development stopped.** A replay of 79 real sessions found almost no real problems, and many false alarms. Read [analysis/replay-2026-12.md](analysis/replay-2026-12.md). This document describes the last state of the product.
+
+**License.** You can use the code under the MIT license or the Apache License 2.0. The files `LICENSE-MIT` and `LICENSE-APACHE` are in the root of the repository.
 
 ## The problem
 

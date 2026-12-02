@@ -7,7 +7,8 @@ This folder holds all documents of the Agentproof project. The [README](../READM
 | Document | What it gives you | Status |
 | --- | --- | --- |
 | [about.md](about.md) | What Agentproof is, how it works, what it checks and its known limits today | Current |
-| [roadmap.md](roadmap.md) | The plan: what is done, what comes next and in which order. Each item has an ID and a status | Current. The work continues from this file |
+| [analysis/replay-2026-12.md](analysis/replay-2026-12.md) | The replay of 79 real sessions on 2 December 2026, and the decision to stop the development | Current |
+| [roadmap.md](roadmap.md) | The plan: what is done, what comes next and in which order. Each item has an ID and a status | Closed on 2 December 2026 |
 
 ## Background
 
